@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estilizando com JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <button onclick="mostrarExercicio('contador')">Contador</button>
+    <button onclick="mostrarExercicio('galeria')">Galeria</button>
+
+    <select onchange="trocarTema(this.value)">
+      <option value="light">Tema Claro</option>
+      <option value="dark">Tema Escuro</option>
+    </select>
+  </nav>
+</header>
+
+<main>
+
+  
+  <section id="contador" class="exercicio ativo">
+    <h2>Contador Interativo</h2>
+
+    <input type="number" id="passo" placeholder="Valor do passo">
+
+    <h1 id="valor">0</h1>
+
+    <button onclick="alterarContador(1)">Incrementar</button>
+    <button onclick="alterarContador(-1)">Decrementar</button>
+  </section>
+
+ 
+  <section id="galeria" class="exercicio">
+    <h2>Galeria de Imagens</h2>
+
+    <img id="imagemPrincipal" src="" alt="Imagem principal">
+
+    <div id="miniaturas"></div>
+  </section>
+
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
